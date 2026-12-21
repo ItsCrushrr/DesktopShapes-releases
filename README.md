@@ -14,7 +14,7 @@ Windows shows a blue "Windows protected your PC" box, because the app isn't sign
 
 ## Updates
 
-Updates install themselves. The app checks a few times a day and switches to the new version in the background. The version number is at the top of the app's window.
+Updates install themselves. The app checks when your PC starts and once a day, and switches to the new version in the background. To get an update right away, click **Check for updates** at the top of the app's window. The version number is at the top of the app's window.
 
 ## Uninstall
 
